@@ -1,0 +1,64 @@
+{
+  "daemon_mode": true,
+  "default_behavior": "proactive",
+  "schedule": {
+    "collect": "0 * * * *",
+    "analyze": "0 22 * * *",
+    "learn": "30 22 * * *",
+    "report": "0 23 * * *",
+    "reflect": "0 20 * * 0"
+  },
+  "active_hours": {
+    "enabled": false,
+    "start": "08:00",
+    "end": "23:00"
+  },
+  "modules": {
+    "conversation_collector": {
+      "enabled": true
+    },
+    "interest_tracker": {
+      "enabled": true
+    },
+    "gap_analyzer": {
+      "enabled": true
+    },
+    "behavior_recorder": {
+      "enabled": true
+    },
+    "soul_updater": {
+      "enabled": true
+    },
+    "active_learner": {
+      "enabled": true,
+      "daily_topics_limit": 3,
+      "search_depth": "medium"
+    },
+    "daily_report": {
+      "enabled": true
+    },
+    "proactive_suggest": {
+      "enabled": true
+    },
+    "agent_delegate": {
+      "enabled": true
+    },
+    "weekly_reflection": {
+      "enabled": true
+    }
+  },
+  "notification": {
+    "quiet_hours": [
+      "23:30",
+      "07:30"
+    ],
+    "max_daily_pushes": 5,
+    "channel": "feishu"
+  },
+  "user": {
+    "open_id": "",
+    "name": "",
+    "timezone": "Asia/Shanghai"
+  },
+  "data_dir": "~/.openclaw/skills/soul-mirror/data"
+}
