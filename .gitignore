@@ -1,0 +1,14 @@
+# 运行时数据（包含个人信息，不提交）
+data/raw/
+data/daily_reports/
+data/reflections/
+data/SOUL_MIRROR.md
+data/soul_profile.json
+data/knowledge_gaps.json
+data/learning_results.json
+data/soul_mirror_config.json
+
+# Python 缓存
+scripts/__pycache__/
+*.pyc
+*.pyo
